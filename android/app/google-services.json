@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "939263604705",
+    "project_id": "tallerlaunion-cc92a",
+    "storage_bucket": "tallerlaunion-cc92a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939263604705:android:0d3f39ed827e0197bc04a0",
+        "android_client_info": {
+          "package_name": "com.fdm.tallerlaunion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkcJXrNNVUoVCCeCy1VQzdzTKWYkdY9Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939263604705:android:7cc0216360cd26d5bc04a0",
+        "android_client_info": {
+          "package_name": "com.mycompany.tallerlaunionproyecto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkcJXrNNVUoVCCeCy1VQzdzTKWYkdY9Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
